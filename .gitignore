@@ -56,3 +56,6 @@ venv.bak/
 # Cloudflared/Ngrok logs
 cloudflared.log
 ngrok.log
+
+# Local data (台本保存用、デフォルトはOFF)
+data/

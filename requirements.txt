@@ -1,2 +1,5 @@
 streamlit
 gtts
+google-generativeai
+googlemaps
+requests
